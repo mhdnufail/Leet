@@ -277,7 +277,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Reverse Linked List](./JavaScript/Easy/Reverse Linked List/)
 - [ ] Linked List Cycle
 - [ ] Linked List Cycle II
-- [x] [Palindrome Linked List](./JavaScript/Easy/Palindrome Linked List/)
+- [x] [Palindrome Linked List](./JavaScript/Easy/234. Palindrome Linked List/)
 - [ ] Remove Nth Node From End of List
 - [ ] Delete Node in a Linked List
 - [ ] Delete the Middle Node of a Linked List

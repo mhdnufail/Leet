@@ -43,7 +43,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Linked List
 - [x] [Reverse Linked List](./JavaScript/Easy/Reverse Linked List/)
-- [x] [Palindrome Linked List](./JavaScript/Easy/Palindrome Linked List/)
+- [x] [Palindrome Linked List](./JavaScript/Easy/234. Palindrome Linked List/)
 - [ ] Linked List Cycle
 - [ ] Linked List Cycle II
 - [ ] Merge Two Sorted Lists
