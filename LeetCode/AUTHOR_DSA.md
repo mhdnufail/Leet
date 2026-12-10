@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 4 / 238 (1.7%)
+- **Completed:** 5 / 238 (2.1%)
 
 ---
 
@@ -99,7 +99,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Sort Colors
 - [ ] Sort Array by Parity
 - [ ] Squares of a Sorted Array
-- [ ] Third Maximum Number
+- [x] [Third Maximum Number](./JavaScript/Easy/Third Maximum Number/)
 - [ ] Maximum Product of Three Numbers
 - [ ] Largest Number At Least Twice of Others
 - [ ] Smallest Range I
