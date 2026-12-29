@@ -1,3 +1,4 @@
+
 function searchInsert(nums, target) {
     let left = 0;
     let right = nums.length - 1;
@@ -8,10 +9,10 @@ function searchInsert(nums, target) {
         if (nums[mid] === target) {
             return mid;
         }
-
-        if (nums[mid] < target) {
+        else if (nums[mid] < target) {
             left = mid + 1;
-        } else {
+        }
+        else {
             right = mid - 1;
         }
     }
